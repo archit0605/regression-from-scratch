@@ -1,0 +1,4 @@
+numpy
+matplotlib
+pandas  # just for data manipulation if needed
+jupyter  # for opening the notebook
